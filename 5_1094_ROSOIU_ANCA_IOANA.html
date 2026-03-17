@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proiect Asteroids - Multimedia</title>
+    <link rel="stylesheet" href="5_1094_ROSOIU_ANCA_IOANA.css">
+</head>
+<body>
+    <div id="header-interfata">
+        <div class="statistici">
+            Scor: <span id="scor">0</span> | Vieti: <span id="vieti">3</span>
+        </div>
+        <div id="top-scoruri">
+            <strong>Top 5 Scoruri:</strong> <span id="lista-top"></span>
+        </div>
+    </div>
+
+    <canvas id="canvasJoc"></canvas>
+
+    <div id="container-controale">
+        <div class="bloc-directii">
+            <button id="btn-sus">↑</button>
+            <div class="rand-mijloc">
+                <button id="btn-stanga">←</button>
+                <button id="btn-jos">↓</button>
+                <button id="btn-dreapta">→</button>
+            </div>
+        </div>
+        <div class="bloc-actiuni">
+            <button id="btn-z">Z (Rotire Stanga)</button>
+            <button id="btn-c">C (Rotire Dreapta)</button>
+            <button id="btn-x">X (FOC)</button>
+        </div>
+    </div>
+
+    <script src="5_1094_ROSOIU_ANCA_IOANA.js"></script>
+</body>
+</html>
